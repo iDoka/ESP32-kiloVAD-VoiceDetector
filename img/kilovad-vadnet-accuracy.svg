@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="552" viewBox="0 0 760 552" font-family="'IBM Plex Mono', 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace">
+<title>kiloVAD keeps finding quiet speech and takes half as many pauses for speech</title>
+<rect width="760" height="552" fill="#ffffff"/>
+<text x="24.0" y="39.0" font-size="15" fill="#1a1a18" font-weight="600">kiloVAD keeps finding quiet speech and takes half as many pauses for speech</text>
+<text x="24.0" y="57.6" font-size="12" fill="#52514e">kiloVAD 2.1k (this port, chunk 30 ms) against VADNet (vadnet1_medium of esp-sr 3.0.0), same</text>
+<text x="24.0" y="76.1" font-size="12" fill="#52514e">ESP32-S3 board, same recordings</text>
+<rect x="24.0" y="92.1" width="10" height="10" rx="2" fill="#C0284A"/>
+<text x="40.0" y="101.6" font-size="12" fill="#1a1a18">kiloVAD</text>
+<rect x="114.4" y="92.1" width="10" height="10" rx="2" fill="#4f68b0"/>
+<text x="130.4" y="101.6" font-size="12" fill="#1a1a18">VADNet</text>
+<text x="24.0" y="137.1" font-size="13" fill="#1a1a18" font-weight="600">Speech found, by input level</text>
+<text x="24.0" y="152.3" font-size="11" fill="#52514e">speech frames reported as speech, %, higher is</text>
+<text x="24.0" y="167.5" font-size="11" fill="#52514e">better; mode 1 of each detector as created,</text>
+<text x="24.0" y="182.7" font-size="11" fill="#52514e">trigger lengths 128 / 1000 ms</text>
+<line x1="54.0" y1="402.7" x2="360.0" y2="402.7" stroke="#e4e3df" stroke-width="1"/>
+<text x="48.0" y="406.7" font-size="11" fill="#8a8985" text-anchor="end">0</text>
+<line x1="54.0" y1="355.2" x2="360.0" y2="355.2" stroke="#e4e3df" stroke-width="1"/>
+<text x="48.0" y="359.2" font-size="11" fill="#8a8985" text-anchor="end">25</text>
+<line x1="54.0" y1="307.7" x2="360.0" y2="307.7" stroke="#e4e3df" stroke-width="1"/>
+<text x="48.0" y="311.7" font-size="11" fill="#8a8985" text-anchor="end">50</text>
+<line x1="54.0" y1="260.2" x2="360.0" y2="260.2" stroke="#e4e3df" stroke-width="1"/>
+<text x="48.0" y="264.2" font-size="11" fill="#8a8985" text-anchor="end">75</text>
+<line x1="54.0" y1="212.7" x2="360.0" y2="212.7" stroke="#e4e3df" stroke-width="1"/>
+<text x="48.0" y="216.7" font-size="11" fill="#8a8985" text-anchor="end">100</text>
+<path d="M100.0,215.3 L207.0,215.3 L314.0,215.5" fill="none" stroke="#C0284A" stroke-width="2" stroke-linejoin="round"/>
+<path d="M100.0,221.2 L207.0,224.1 L314.0,337.3" fill="none" stroke="#4f68b0" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="100.0" cy="215.3" r="4" fill="#C0284A" stroke="#ffffff" stroke-width="2"/>
+<text x="100.0" y="206.3" font-size="12" fill="#1a1a18" text-anchor="middle">98.6</text>
+<circle cx="207.0" cy="215.3" r="4" fill="#C0284A" stroke="#ffffff" stroke-width="2"/>
+<text x="207.0" y="206.3" font-size="12" fill="#1a1a18" text-anchor="middle">98.6</text>
+<circle cx="314.0" cy="215.5" r="4" fill="#C0284A" stroke="#ffffff" stroke-width="2"/>
+<text x="314.0" y="206.5" font-size="12" fill="#1a1a18" text-anchor="middle">98.5</text>
+<circle cx="100.0" cy="221.2" r="4" fill="#4f68b0" stroke="#ffffff" stroke-width="2"/>
+<text x="100.0" y="239.2" font-size="12" fill="#1a1a18" text-anchor="middle">95.5</text>
+<circle cx="207.0" cy="224.1" r="4" fill="#4f68b0" stroke="#ffffff" stroke-width="2"/>
+<text x="181.0" y="242.1" font-size="12" fill="#1a1a18" text-anchor="middle">94.0</text>
+<circle cx="314.0" cy="337.3" r="4" fill="#4f68b0" stroke="#ffffff" stroke-width="2"/>
+<text x="314.0" y="355.3" font-size="12" fill="#1a1a18" text-anchor="middle">34.4</text>
+<text x="100.0" y="418.7" font-size="11" fill="#52514e" text-anchor="middle">as recorded</text>
+<text x="100.0" y="433.8" font-size="11" fill="#8a8985" text-anchor="middle">−19 dBFS</text>
+<text x="207.0" y="418.7" font-size="11" fill="#52514e" text-anchor="middle">20 dB quieter</text>
+<text x="207.0" y="433.8" font-size="11" fill="#8a8985" text-anchor="middle">−39 dBFS</text>
+<text x="314.0" y="418.7" font-size="11" fill="#52514e" text-anchor="middle">40 dB quieter</text>
+<text x="314.0" y="433.8" font-size="11" fill="#8a8985" text-anchor="middle">−59 dBFS</text>
+<text x="24.0" y="457.0" font-size="11" fill="#8a8985">VADNet at −40 dB: 90 % of the frames are below its</text>
+<text x="24.0" y="472.2" font-size="11" fill="#8a8985">energy gate (−60 dBFS after create); with the gate</text>
+<text x="24.0" y="487.4" font-size="11" fill="#8a8985">off it finds 87 to 95 %</text>
+<text x="400.0" y="137.1" font-size="13" fill="#1a1a18" font-weight="600">False triggers at equal recall</text>
+<text x="400.0" y="152.3" font-size="11" fill="#52514e">share of frames without speech reported as speech,</text>
+<text x="400.0" y="167.5" font-size="11" fill="#52514e">%, lower is better; decision per frame, both set</text>
+<text x="400.0" y="182.7" font-size="11" fill="#52514e">to 90.5 % recall</text>
+<line x1="430.0" y1="402.7" x2="736.0" y2="402.7" stroke="#e4e3df" stroke-width="1"/>
+<text x="424.0" y="406.7" font-size="11" fill="#8a8985" text-anchor="end">0</text>
+<line x1="430.0" y1="364.7" x2="736.0" y2="364.7" stroke="#e4e3df" stroke-width="1"/>
+<text x="424.0" y="368.7" font-size="11" fill="#8a8985" text-anchor="end">10</text>
+<line x1="430.0" y1="326.7" x2="736.0" y2="326.7" stroke="#e4e3df" stroke-width="1"/>
+<text x="424.0" y="330.7" font-size="11" fill="#8a8985" text-anchor="end">20</text>
+<line x1="430.0" y1="288.7" x2="736.0" y2="288.7" stroke="#e4e3df" stroke-width="1"/>
+<text x="424.0" y="292.7" font-size="11" fill="#8a8985" text-anchor="end">30</text>
+<line x1="430.0" y1="250.7" x2="736.0" y2="250.7" stroke="#e4e3df" stroke-width="1"/>
+<text x="424.0" y="254.7" font-size="11" fill="#8a8985" text-anchor="end">40</text>
+<line x1="430.0" y1="212.7" x2="736.0" y2="212.7" stroke="#e4e3df" stroke-width="1"/>
+<text x="424.0" y="216.7" font-size="11" fill="#8a8985" text-anchor="end">50</text>
+<path d="M459.5,402.7 V325.7 Q459.5,321.7 463.5,321.7 H501.5 Q505.5,321.7 505.5,325.7 V402.7 Z" fill="#C0284A"/>
+<text x="482.5" y="315.7" font-size="12" fill="#1a1a18" text-anchor="middle">21.3</text>
+<path d="M507.5,402.7 V252.8 Q507.5,248.8 511.5,248.8 H549.5 Q553.5,248.8 553.5,252.8 V402.7 Z" fill="#4f68b0"/>
+<text x="530.5" y="242.8" font-size="12" fill="#1a1a18" text-anchor="middle">40.5</text>
+<path d="M612.5,402.7 V350.4 Q612.5,346.4 616.5,346.4 H654.5 Q658.5,346.4 658.5,350.4 V402.7 Z" fill="#C0284A"/>
+<text x="635.5" y="340.4" font-size="12" fill="#1a1a18" text-anchor="middle">14.8</text>
+<path d="M660.5,402.7 V345.9 Q660.5,341.9 664.5,341.9 H702.5 Q706.5,341.9 706.5,345.9 V402.7 Z" fill="#4f68b0"/>
+<text x="683.5" y="335.9" font-size="12" fill="#1a1a18" text-anchor="middle">16.0</text>
+<text x="506.5" y="418.7" font-size="11" fill="#52514e" text-anchor="middle">pauses between speech</text>
+<text x="506.5" y="433.8" font-size="11" fill="#8a8985" text-anchor="middle">TEN VAD test set</text>
+<text x="659.5" y="418.7" font-size="11" fill="#52514e" text-anchor="middle">noise without speech</text>
+<text x="659.5" y="433.8" font-size="11" fill="#8a8985" text-anchor="middle">sample of ESC-50</text>
+<text x="400.0" y="457.0" font-size="11" fill="#8a8985">noise: no difference shown, the two halves of the</text>
+<text x="400.0" y="472.2" font-size="11" fill="#8a8985">sample differ by more than the detectors do</text>
+<text x="24.0" y="512.6" font-size="11" fill="#8a8985">COMPARISON.md: TEN VAD test set (30 recordings) and 100 clips of ESC-50, kiloVAD port 0.3.0 and 0.3.1,</text>
+<text x="24.0" y="527.7" font-size="11" fill="#8a8985">31.12.2026</text>
+</svg>

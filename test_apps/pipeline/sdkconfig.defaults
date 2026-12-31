@@ -1,0 +1,14 @@
+# SPDX-FileCopyrightText: 2026 Dmitry Murzinov
+# SPDX-License-Identifier: MIT
+#
+# Common to every chip; ESP-IDF adds sdkconfig.defaults.<target> of the same folder by itself.
+CONFIG_COMPILER_OPTIMIZATION_PERF=y
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192
+CONFIG_ESP_TASK_WDT_EN=n
+CONFIG_ESP_INT_WDT=n
+# Console on both USB connectors of a development board: UART0 (the USB-to-UART bridge) is the primary console,
+# the chip's own USB Serial/JTAG port repeats the output.  These are the defaults of ESP-IDF for chips with a USB
+# Serial/JTAG controller; they are written out because the board run depends on them.  For a board whose only
+# connector is the chip's own USB port, add sdkconfig.usbconsole.
+CONFIG_ESP_CONSOLE_UART_DEFAULT=y
+CONFIG_ESP_CONSOLE_SECONDARY_USB_SERIAL_JTAG=y

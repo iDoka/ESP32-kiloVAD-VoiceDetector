@@ -1,0 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Dmitry Murzinov
+# SPDX-License-Identifier: MIT
+
+dependencies:
+  espressif/esp-sr: "==3.0.0"

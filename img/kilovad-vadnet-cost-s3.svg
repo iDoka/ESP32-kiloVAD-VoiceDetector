@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="433" viewBox="0 0 760 433" font-family="'IBM Plex Mono', 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace">
+<title>On an ESP32-S3 kiloVAD is faster, 17 times smaller in flash and needs no PSRAM</title>
+<rect width="760" height="433" fill="#ffffff"/>
+<text x="24.0" y="39.0" font-size="15" fill="#1a1a18" font-weight="600">On an ESP32-S3 kiloVAD is faster, 17 times smaller in flash and needs no PSRAM</text>
+<text x="24.0" y="57.6" font-size="12" fill="#52514e">kiloVAD 2.1k (this port, float front end, vector kernels) against VADNet (vadnet1_medium of esp-sr</text>
+<text x="24.0" y="76.1" font-size="12" fill="#52514e">3.0.0), one board, 240 MHz</text>
+<text x="24.0" y="94.7" font-size="12" fill="#52514e">a shorter bar is better; flash, RAM and PSRAM are drawn to one scale</text>
+<text x="24.0" y="135.7" font-size="13" fill="#1a1a18" font-weight="600">Time per decision</text>
+<text x="24.0" y="151.7" font-size="12" fill="#52514e">24 % less processor time</text>
+<text x="24.0" y="167.7" font-size="12" fill="#52514e">per second of audio</text>
+<text x="278.2" y="136.7" font-size="11" fill="#52514e" text-anchor="end">kiloVAD</text>
+<path d="M286.2,124.7 H426.1 Q429.1,124.7 429.1,127.7 V137.7 Q429.1,140.7 426.1,140.7 H286.2 Z" fill="#C0284A"/>
+<text x="437.1" y="137.2" font-size="12" fill="#1a1a18">1.64 ms per 30 ms · load 5.5 %</text>
+<text x="278.2" y="156.7" font-size="11" fill="#52514e" text-anchor="end">VADNet</text>
+<path d="M286.2,144.7 H483.2 Q486.2,144.7 486.2,147.7 V157.7 Q486.2,160.7 483.2,160.7 H286.2 Z" fill="#4f68b0"/>
+<text x="494.2" y="157.2" font-size="12" fill="#1a1a18">2.29 ms per 32 ms · load 7.2 %</text>
+<line x1="24" y1="181.7" x2="736" y2="181.7" stroke="#e4e3df" stroke-width="1"/>
+<text x="24.0" y="206.7" font-size="13" fill="#1a1a18" font-weight="600">Flash</text>
+<text x="24.0" y="222.7" font-size="12" fill="#52514e">17 times less</text>
+<text x="278.2" y="207.7" font-size="11" fill="#52514e" text-anchor="end">kiloVAD</text>
+<path d="M286.2,195.7 H295.2 Q298.2,195.7 298.2,198.7 V208.7 Q298.2,211.7 295.2,211.7 H286.2 Z" fill="#C0284A"/>
+<text x="306.2" y="208.2" font-size="12" fill="#1a1a18">22 KB, weights included</text>
+<text x="278.2" y="227.7" font-size="11" fill="#52514e" text-anchor="end">VADNet</text>
+<rect x="286.2" y="215.7" width="45.4" height="16" fill="#4f68b0"/>
+<path d="M333.6,215.7 H485.2 Q488.2,215.7 488.2,218.7 V228.7 Q488.2,231.7 485.2,231.7 H333.6 Z" fill="#c1cae3"/>
+<text x="496.2" y="228.2" font-size="12" fill="#1a1a18">371 KB: 84 code + 287 model</text>
+<line x1="24" y1="245.7" x2="736" y2="245.7" stroke="#e4e3df" stroke-width="1"/>
+<text x="24.0" y="270.7" font-size="13" fill="#1a1a18" font-weight="600">Internal RAM</text>
+<text x="24.0" y="286.7" font-size="12" fill="#52514e">14 KB more</text>
+<text x="278.2" y="271.7" font-size="11" fill="#52514e" text-anchor="end">kiloVAD</text>
+<path d="M286.2,259.7 H301.8 Q304.8,259.7 304.8,262.7 V272.7 Q304.8,275.7 301.8,275.7 H286.2 Z" fill="#C0284A"/>
+<text x="312.8" y="272.2" font-size="12" fill="#1a1a18">34.5 KB</text>
+<text x="278.2" y="291.7" font-size="11" fill="#52514e" text-anchor="end">VADNet</text>
+<path d="M286.2,279.7 H294.3 Q297.3,279.7 297.3,282.7 V292.7 Q297.3,295.7 294.3,295.7 H286.2 Z" fill="#4f68b0"/>
+<text x="305.3" y="292.2" font-size="12" fill="#1a1a18">20.6 KB</text>
+<line x1="24" y1="309.7" x2="736" y2="309.7" stroke="#e4e3df" stroke-width="1"/>
+<text x="24.0" y="334.7" font-size="13" fill="#1a1a18" font-weight="600">PSRAM</text>
+<text x="24.0" y="350.7" font-size="12" fill="#52514e">not needed</text>
+<text x="278.2" y="335.7" font-size="11" fill="#52514e" text-anchor="end">kiloVAD</text>
+<rect x="286.2" y="323.7" width="2" height="16" fill="#C0284A"/>
+<text x="296.2" y="336.2" font-size="12" fill="#1a1a18">0</text>
+<text x="278.2" y="355.7" font-size="11" fill="#52514e" text-anchor="end">VADNet</text>
+<path d="M286.2,343.7 H448.4 Q451.4,343.7 451.4,346.7 V356.7 Q451.4,359.7 448.4,359.7 H286.2 Z" fill="#4f68b0"/>
+<text x="459.4" y="356.2" font-size="12" fill="#1a1a18">306 KB</text>
+<text x="24.0" y="392.9" font-size="11" fill="#8a8985">COMPARISON.md and BENCHMARK.md: ESP32-S3 board, ESP-IDF v5.5.7, mean over the TEN VAD test set, memory per</text>
+<text x="24.0" y="408.0" font-size="11" fill="#8a8985">detector, load of one core, 31.12.2026</text>
+</svg>

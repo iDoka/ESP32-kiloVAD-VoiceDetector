@@ -1,0 +1,70 @@
+{
+  "type": "line",
+  "title": "40 dB quieter, kiloVAD keeps its curve and VADNet shifts",
+  "subtitle": [
+    "false positive rate on pauses at the recall of the x axis, TEN VAD test set, VADNet gate off",
+    "per cent, lower is better; dashed: 40 dB quieter (VADNet reaches 85.6 % recall at most there)"
+  ],
+  "unit": "%",
+  "decimals": 1,
+  "x_title": "recall on speech",
+  "y_min": 0,
+  "categories": [
+    "60 %",
+    "65 %",
+    "70 %",
+    "75 %",
+    "80 %",
+    "85 %"
+  ],
+  "series": [
+    {
+      "name": "kiloVAD",
+      "values": [
+        2.93,
+        4.01,
+        4.81,
+        6.53,
+        9.14,
+        12.99
+      ]
+    },
+    {
+      "name": "VADNet",
+      "values": [
+        4.22,
+        5.71,
+        7.94,
+        10.32,
+        15.91,
+        25.06
+      ]
+    },
+    {
+      "name": "kiloVAD, −40 dB",
+      "values": [
+        2.76,
+        3.74,
+        4.83,
+        6.02,
+        8.92,
+        12.62
+      ],
+      "dashed": true
+    },
+    {
+      "name": "VADNet, −40 dB",
+      "values": [
+        6.75,
+        8.04,
+        9.97,
+        12.75,
+        15.09,
+        19.01
+      ],
+      "dashed": true
+    }
+  ],
+  "colors": ["#C0284A", "#4f68b0", "#C0284A", "#4f68b0"],
+  "source": "COMPARISON.md: esp-sr 3.0.0 (vadnet1_medium, decisions per frame, linear interpolation between its thresholds), kiloVAD port 0.3.0 and 0.3.1 (chunk 30 ms), 31.12.2026"
+}

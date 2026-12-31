@@ -1,0 +1,8 @@
+# SPDX-FileCopyrightText: 2026 Dmitry Murzinov
+# SPDX-License-Identifier: MIT
+#
+# added to sdkconfig.defaults for a board whose only connector is the chip's own USB port:
+#   -DSDKCONFIG_DEFAULTS="sdkconfig.defaults;sdkconfig.usbconsole"
+# The USB Serial/JTAG controller becomes the primary console.  A write then waits up to 50 ms for the host to take
+# the data and drops it after that, so the host has to be reading while the test runs (tools/capture_console.py is).
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y

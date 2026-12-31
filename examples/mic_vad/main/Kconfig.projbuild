@@ -1,0 +1,26 @@
+# SPDX-FileCopyrightText: 2026 Dmitry Murzinov
+# SPDX-License-Identifier: MIT
+
+menu "kiloVAD microphone example"
+
+    config MIC_VAD_BCLK_GPIO
+        int "I2S bit clock pin"
+        default 41
+
+    config MIC_VAD_WS_GPIO
+        int "I2S word select pin"
+        default 42
+
+    config MIC_VAD_DIN_GPIO
+        int "I2S data pin of the microphone"
+        default 2
+
+    config MIC_VAD_SHIFT
+        int "Right shift of the 32-bit microphone word"
+        range 8 16
+        default 14
+        help
+            An I2S MEMS microphone delivers 24 significant bits in a 32-bit slot.  A shift by 16 keeps the top
+            16 bits; a smaller shift adds gain (6 dB per bit) and the result is clipped.
+
+endmenu

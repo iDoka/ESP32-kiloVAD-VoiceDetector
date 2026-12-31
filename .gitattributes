@@ -1,0 +1,35 @@
+# text files: line endings normalised in the repository, LF in the working tree
+* text=auto eol=lf
+
+*.c text eol=lf
+*.h text eol=lf
+*.S text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+*.cmake text eol=lf
+*.lf text eol=lf
+*.csv text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+CMakeLists.txt text eol=lf
+Kconfig text eol=lf
+Kconfig.projbuild text eol=lf
+Makefile text eol=lf
+sdkconfig.* text eol=lf
+
+# binary
+*.png binary
+*.bin binary
+*.pcm binary
+*.wav binary
+*.pdf binary
+
+# figures are generated from their .chart.json / .figure.json / .diagram.json sources
+*.svg text eol=lf linguist-generated
+
+# generated tables: kept out of diffs and of the language statistics
+components/kilovad/src/kilovad_tables.c linguist-generated
+components/kilovad/src/kilovad_tables.h linguist-generated
+tools/kilovad_q.json linguist-generated
+*.S linguist-language=Assembly

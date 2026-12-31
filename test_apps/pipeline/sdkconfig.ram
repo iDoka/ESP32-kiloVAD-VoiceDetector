@@ -1,0 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Dmitry Murzinov
+# SPDX-License-Identifier: MIT
+#
+# added to sdkconfig.defaults to keep the code and the tables of the detector in RAM:
+#   -DSDKCONFIG_DEFAULTS="sdkconfig.defaults;sdkconfig.ram"
+CONFIG_KILOVAD_PLACE_IN_RAM=y

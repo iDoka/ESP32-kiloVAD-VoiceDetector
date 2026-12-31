@@ -1,0 +1,9 @@
+# SPDX-FileCopyrightText: 2026 Dmitry Murzinov
+# SPDX-License-Identifier: MIT
+#
+# An ESP32-P4 of revision 3.0 or later with 16 MB of flash and the PSRAM of its package (16-line mode, 200 MHz: the
+# defaults of ESP-IDF, written out because the measurement depends on them).  CPU at 400 MHz, L2 cache 128 KB with
+# 64-byte lines: the defaults too.
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_400=y
+CONFIG_SPIRAM_MODE_HEX=y
+CONFIG_SPIRAM_SPEED_200M=y

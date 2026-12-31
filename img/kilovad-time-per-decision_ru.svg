@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="493" viewBox="0 0 760 493" font-family="'IBM Plex Mono', 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace">
+<title>Одно решение: 1,1 мс на ESP32-P4, 1,7 мс на ESP32-S3, 7,8–8,7 мс на ESP32-C3</title>
+<rect width="760" height="493" fill="#ffffff"/>
+<text x="24.0" y="39.0" font-size="15" fill="#1a1a18" font-weight="600">Одно решение: 1,1 мс на ESP32-P4, 1,7 мс на ESP32-S3, 7,8–8,7 мс на ESP32-C3</text>
+<text x="24.0" y="57.6" font-size="12" fill="#52514e">время на решение при шаге 30 мс, измерено на платах</text>
+<text x="24.0" y="76.1" font-size="12" fill="#52514e">миллисекунды, меньше - лучше</text>
+<line x1="345.6" y1="92.1" x2="345.6" y2="414.1" stroke="#e4e3df" stroke-width="1"/>
+<text x="345.6" y="430.1" font-size="11" fill="#8a8985" text-anchor="middle">0</text>
+<line x1="428.1" y1="92.1" x2="428.1" y2="414.1" stroke="#e4e3df" stroke-width="1"/>
+<text x="428.1" y="430.1" font-size="11" fill="#8a8985" text-anchor="middle">2,5</text>
+<line x1="510.6" y1="92.1" x2="510.6" y2="414.1" stroke="#e4e3df" stroke-width="1"/>
+<text x="510.6" y="430.1" font-size="11" fill="#8a8985" text-anchor="middle">5</text>
+<line x1="593.1" y1="92.1" x2="593.1" y2="414.1" stroke="#e4e3df" stroke-width="1"/>
+<text x="593.1" y="430.1" font-size="11" fill="#8a8985" text-anchor="middle">7,5</text>
+<line x1="675.6" y1="92.1" x2="675.6" y2="414.1" stroke="#e4e3df" stroke-width="1"/>
+<text x="675.6" y="430.1" font-size="11" fill="#8a8985" text-anchor="middle">10</text>
+<text x="333.6" y="113.1" font-size="12" fill="#1a1a18" text-anchor="end" font-weight="600">ESP32-P4 · float · векторные ядра</text>
+<path d="M345.6,98.1 H378.6 Q382.6,98.1 382.6,102.1 V116.1 Q382.6,120.1 378.6,120.1 H345.6 Z" fill="#C0284A"/>
+<text x="388.6" y="113.1" font-size="12" fill="#1a1a18" font-weight="600">1,12 мс</text>
+<text x="333.6" y="145.1" font-size="12" fill="#1a1a18" text-anchor="end">ESP32-P4 · float · ядра на C</text>
+<path d="M345.6,130.1 H402.0 Q406.0,130.1 406.0,134.1 V148.1 Q406.0,152.1 402.0,152.1 H345.6 Z" fill="#b9b8b2"/>
+<text x="412.0" y="145.1" font-size="12" fill="#1a1a18">1,83 мс</text>
+<text x="333.6" y="177.1" font-size="12" fill="#1a1a18" text-anchor="end">ESP32-P4 · целочисленный · векторные ядра</text>
+<path d="M345.6,162.1 H400.0 Q404.0,162.1 404.0,166.1 V180.1 Q404.0,184.1 400.0,184.1 H345.6 Z" fill="#b9b8b2"/>
+<text x="410.0" y="177.1" font-size="12" fill="#1a1a18">1,77 мс</text>
+<text x="333.6" y="209.1" font-size="12" fill="#1a1a18" text-anchor="end">ESP32-P4 · целочисленный · ядра на C</text>
+<path d="M345.6,194.1 H423.4 Q427.4,194.1 427.4,198.1 V212.1 Q427.4,216.1 423.4,216.1 H345.6 Z" fill="#b9b8b2"/>
+<text x="433.4" y="209.1" font-size="12" fill="#1a1a18">2,48 мс</text>
+<text x="333.6" y="241.1" font-size="12" fill="#1a1a18" text-anchor="end">ESP32-S3 · float · векторные ядра</text>
+<path d="M345.6,226.1 H396.4 Q400.4,226.1 400.4,230.1 V244.1 Q400.4,248.1 396.4,248.1 H345.6 Z" fill="#b9b8b2"/>
+<text x="406.4" y="241.1" font-size="12" fill="#1a1a18">1,66 мс</text>
+<text x="333.6" y="273.1" font-size="12" fill="#1a1a18" text-anchor="end">ESP32-S3 · float · ядра на C</text>
+<path d="M345.6,258.1 H442.9 Q446.9,258.1 446.9,262.1 V276.1 Q446.9,280.1 442.9,280.1 H345.6 Z" fill="#b9b8b2"/>
+<text x="452.9" y="273.1" font-size="12" fill="#1a1a18">3,07 мс</text>
+<text x="333.6" y="305.1" font-size="12" fill="#1a1a18" text-anchor="end">ESP32-S3 · целочисленный · векторные ядра</text>
+<path d="M345.6,290.1 H448.5 Q452.5,290.1 452.5,294.1 V308.1 Q452.5,312.1 448.5,312.1 H345.6 Z" fill="#b9b8b2"/>
+<text x="458.5" y="305.1" font-size="12" fill="#1a1a18">3,24 мс</text>
+<text x="333.6" y="337.1" font-size="12" fill="#1a1a18" text-anchor="end">ESP32-S3 · целочисленный · ядра на C</text>
+<path d="M345.6,322.1 H495.1 Q499.1,322.1 499.1,326.1 V340.1 Q499.1,344.1 495.1,344.1 H345.6 Z" fill="#b9b8b2"/>
+<text x="505.1" y="337.1" font-size="12" fill="#1a1a18">4,65 мс</text>
+<text x="333.6" y="369.1" font-size="12" fill="#1a1a18" text-anchor="end">ESP32-C3 · целочисленный · C · код в ОЗУ</text>
+<path d="M345.6,354.1 H599.0 Q603.0,354.1 603.0,358.1 V372.1 Q603.0,376.1 599.0,376.1 H345.6 Z" fill="#b9b8b2"/>
+<text x="609.0" y="369.1" font-size="12" fill="#1a1a18">7,80 мс</text>
+<text x="333.6" y="401.1" font-size="12" fill="#1a1a18" text-anchor="end">ESP32-C3 · целочисленный · C · код во флеше</text>
+<path d="M345.6,386.1 H628.4 Q632.4,386.1 632.4,390.1 V404.1 Q632.4,408.1 628.4,408.1 H345.6 Z" fill="#b9b8b2"/>
+<text x="638.4" y="401.1" font-size="12" fill="#1a1a18">8,69 мс</text>
+<line x1="345.59999999999997" y1="92.1" x2="345.59999999999997" y2="414.1" stroke="#8a8985" stroke-width="1"/>
+<text x="24.0" y="453.3" font-size="11" fill="#8a8985">BENCHMARK_ru.md: ESP32-P4 v3.2, 400 МГц; ESP32-S3 v0.2, 240 МГц; ESP32-C3 v0.4, 160 МГц; ESP-IDF v5.5.7;</text>
+<text x="24.0" y="468.5" font-size="11" fill="#8a8985">порт 0.3.2; 31.12.2026</text>
+</svg>

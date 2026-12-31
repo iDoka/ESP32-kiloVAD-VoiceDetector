@@ -1,0 +1,43 @@
+{
+  "type": "bar",
+  "title": "One decision: 1.1 ms on the ESP32-P4, 1.7 ms on the S3, 7.8–8.7 ms on the C3",
+  "subtitle": [
+    "time per decision at a chunk of 30 ms, measured on the boards",
+    "milliseconds, lower is better"
+  ],
+  "unit": "ms",
+  "decimals": 2,
+  "categories": [
+    "ESP32-P4 · float · vector kernels",
+    "ESP32-P4 · float · C kernels",
+    "ESP32-P4 · integer · vector kernels",
+    "ESP32-P4 · integer · C kernels",
+    "ESP32-S3 · float · vector kernels",
+    "ESP32-S3 · float · C kernels",
+    "ESP32-S3 · integer · vector kernels",
+    "ESP32-S3 · integer · C kernels",
+    "ESP32-C3 · integer · C · code in RAM",
+    "ESP32-C3 · integer · C · code in flash"
+  ],
+  "series": [
+    {
+      "name": "time per decision",
+      "values": [
+        1.12,
+        1.83,
+        1.77,
+        2.48,
+        1.66,
+        3.07,
+        3.24,
+        4.65,
+        7.8,
+        8.69
+      ]
+    }
+  ],
+  "orientation": "horizontal",
+  "highlight": 0,
+  "colors": ["#C0284A"],
+  "source": "BENCHMARK.md: ESP32-P4 v3.2 at 400 MHz, ESP32-S3 v0.2 at 240 MHz, ESP32-C3 v0.4 at 160 MHz, ESP-IDF v5.5.7, port 0.3.2, 31.12.2026"
+}

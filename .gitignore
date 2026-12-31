@@ -1,0 +1,37 @@
+# ESP-IDF build output
+build/
+build_*/
+sdkconfig
+sdkconfig.old
+# fetched by the component manager; the releases are pinned in the idf_component.yml files, so the lock file
+# (it records the target and local paths of whoever built last) is not tracked
+managed_components/
+dependencies.lock
+# the tracked defaults stay: sdkconfig.defaults, sdkconfig.defaults.<target>, sdkconfig.integer, ...
+!sdkconfig.defaults
+!sdkconfig.defaults.*
+
+# host builds and test data
+*.o
+*.a
+*.elf
+*.bin
+*.map
+*.pcm
+*.wav
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# editors and operating systems
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Dmitry Murzinov
+# SPDX-License-Identifier: MIT
+#
+# added to sdkconfig.defaults for a build with the integer front end on a chip that has a floating-point unit:
+#   -DSDKCONFIG_DEFAULTS="sdkconfig.defaults;sdkconfig.integer"
+CONFIG_KILOVAD_FLOAT_FRONTEND=n

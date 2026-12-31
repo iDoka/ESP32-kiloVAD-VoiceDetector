@@ -1,0 +1,10 @@
+# SPDX-FileCopyrightText: 2026 Dmitry Murzinov
+# SPDX-License-Identifier: MIT
+
+[mapping:kilovad]
+archive: libkilovad.a
+entries:
+    if KILOVAD_PLACE_IN_RAM = y:
+        * (noflash)
+    else:
+        * (default)

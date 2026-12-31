@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="493" viewBox="0 0 760 493" font-family="'IBM Plex Mono', 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace">
+<title>One decision: 1.1 ms on the ESP32-P4, 1.7 ms on the S3, 7.8–8.7 ms on the C3</title>
+<rect width="760" height="493" fill="#ffffff"/>
+<text x="24.0" y="39.0" font-size="15" fill="#1a1a18" font-weight="600">One decision: 1.1 ms on the ESP32-P4, 1.7 ms on the S3, 7.8–8.7 ms on the C3</text>
+<text x="24.0" y="57.6" font-size="12" fill="#52514e">time per decision at a chunk of 30 ms, measured on the boards</text>
+<text x="24.0" y="76.1" font-size="12" fill="#52514e">milliseconds, lower is better</text>
+<line x1="309.6" y1="92.1" x2="309.6" y2="414.1" stroke="#e4e3df" stroke-width="1"/>
+<text x="309.6" y="430.1" font-size="11" fill="#8a8985" text-anchor="middle">0</text>
+<line x1="401.1" y1="92.1" x2="401.1" y2="414.1" stroke="#e4e3df" stroke-width="1"/>
+<text x="401.1" y="430.1" font-size="11" fill="#8a8985" text-anchor="middle">2.5</text>
+<line x1="492.6" y1="92.1" x2="492.6" y2="414.1" stroke="#e4e3df" stroke-width="1"/>
+<text x="492.6" y="430.1" font-size="11" fill="#8a8985" text-anchor="middle">5</text>
+<line x1="584.1" y1="92.1" x2="584.1" y2="414.1" stroke="#e4e3df" stroke-width="1"/>
+<text x="584.1" y="430.1" font-size="11" fill="#8a8985" text-anchor="middle">7.5</text>
+<line x1="675.6" y1="92.1" x2="675.6" y2="414.1" stroke="#e4e3df" stroke-width="1"/>
+<text x="675.6" y="430.1" font-size="11" fill="#8a8985" text-anchor="middle">10</text>
+<text x="297.6" y="113.1" font-size="12" fill="#1a1a18" text-anchor="end" font-weight="600">ESP32-P4 · float · vector kernels</text>
+<path d="M309.6,98.1 H346.6 Q350.6,98.1 350.6,102.1 V116.1 Q350.6,120.1 346.6,120.1 H309.6 Z" fill="#C0284A"/>
+<text x="356.6" y="113.1" font-size="12" fill="#1a1a18" font-weight="600">1.12 ms</text>
+<text x="297.6" y="145.1" font-size="12" fill="#1a1a18" text-anchor="end">ESP32-P4 · float · C kernels</text>
+<path d="M309.6,130.1 H372.6 Q376.6,130.1 376.6,134.1 V148.1 Q376.6,152.1 372.6,152.1 H309.6 Z" fill="#b9b8b2"/>
+<text x="382.6" y="145.1" font-size="12" fill="#1a1a18">1.83 ms</text>
+<text x="297.6" y="177.1" font-size="12" fill="#1a1a18" text-anchor="end">ESP32-P4 · integer · vector kernels</text>
+<path d="M309.6,162.1 H370.4 Q374.4,162.1 374.4,166.1 V180.1 Q374.4,184.1 370.4,184.1 H309.6 Z" fill="#b9b8b2"/>
+<text x="380.4" y="177.1" font-size="12" fill="#1a1a18">1.77 ms</text>
+<text x="297.6" y="209.1" font-size="12" fill="#1a1a18" text-anchor="end">ESP32-P4 · integer · C kernels</text>
+<path d="M309.6,194.1 H396.4 Q400.4,194.1 400.4,198.1 V212.1 Q400.4,216.1 396.4,216.1 H309.6 Z" fill="#b9b8b2"/>
+<text x="406.4" y="209.1" font-size="12" fill="#1a1a18">2.48 ms</text>
+<text x="297.6" y="241.1" font-size="12" fill="#1a1a18" text-anchor="end">ESP32-S3 · float · vector kernels</text>
+<path d="M309.6,226.1 H366.4 Q370.4,226.1 370.4,230.1 V244.1 Q370.4,248.1 366.4,248.1 H309.6 Z" fill="#b9b8b2"/>
+<text x="376.4" y="241.1" font-size="12" fill="#1a1a18">1.66 ms</text>
+<text x="297.6" y="273.1" font-size="12" fill="#1a1a18" text-anchor="end">ESP32-S3 · float · C kernels</text>
+<path d="M309.6,258.1 H418.0 Q422.0,258.1 422.0,262.1 V276.1 Q422.0,280.1 418.0,280.1 H309.6 Z" fill="#b9b8b2"/>
+<text x="428.0" y="273.1" font-size="12" fill="#1a1a18">3.07 ms</text>
+<text x="297.6" y="305.1" font-size="12" fill="#1a1a18" text-anchor="end">ESP32-S3 · integer · vector kernels</text>
+<path d="M309.6,290.1 H424.2 Q428.2,290.1 428.2,294.1 V308.1 Q428.2,312.1 424.2,312.1 H309.6 Z" fill="#b9b8b2"/>
+<text x="434.2" y="305.1" font-size="12" fill="#1a1a18">3.24 ms</text>
+<text x="297.6" y="337.1" font-size="12" fill="#1a1a18" text-anchor="end">ESP32-S3 · integer · C kernels</text>
+<path d="M309.6,322.1 H475.8 Q479.8,322.1 479.8,326.1 V340.1 Q479.8,344.1 475.8,344.1 H309.6 Z" fill="#b9b8b2"/>
+<text x="485.8" y="337.1" font-size="12" fill="#1a1a18">4.65 ms</text>
+<text x="297.6" y="369.1" font-size="12" fill="#1a1a18" text-anchor="end">ESP32-C3 · integer · C · code in RAM</text>
+<path d="M309.6,354.1 H591.1 Q595.1,354.1 595.1,358.1 V372.1 Q595.1,376.1 591.1,376.1 H309.6 Z" fill="#b9b8b2"/>
+<text x="601.1" y="369.1" font-size="12" fill="#1a1a18">7.80 ms</text>
+<text x="297.6" y="401.1" font-size="12" fill="#1a1a18" text-anchor="end">ESP32-C3 · integer · C · code in flash</text>
+<path d="M309.6,386.1 H623.7 Q627.7,386.1 627.7,390.1 V404.1 Q627.7,408.1 623.7,408.1 H309.6 Z" fill="#b9b8b2"/>
+<text x="633.7" y="401.1" font-size="12" fill="#1a1a18">8.69 ms</text>
+<line x1="309.59999999999997" y1="92.1" x2="309.59999999999997" y2="414.1" stroke="#8a8985" stroke-width="1"/>
+<text x="24.0" y="453.3" font-size="11" fill="#8a8985">BENCHMARK.md: ESP32-P4 v3.2 at 400 MHz, ESP32-S3 v0.2 at 240 MHz, ESP32-C3 v0.4 at 160 MHz, ESP-IDF v5.5.7,</text>
+<text x="24.0" y="468.5" font-size="11" fill="#8a8985">port 0.3.2, 31.12.2026</text>
+</svg>

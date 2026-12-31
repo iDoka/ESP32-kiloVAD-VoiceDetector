@@ -1,0 +1,39 @@
+{
+  "type": "scorecard",
+  "title": "On an ESP32-S3 kiloVAD is faster, 17 times smaller in flash and needs no PSRAM",
+  "subtitle": [
+    "kiloVAD 2.1k (this port, float front end, vector kernels) against VADNet (vadnet1_medium of esp-sr 3.0.0), one board, 240 MHz",
+    "a shorter bar is better; flash, RAM and PSRAM are drawn to one scale"
+  ],
+  "names": ["kiloVAD", "VADNet"],
+  "rows": [
+    {
+      "title": "Time per decision",
+      "verdict": "24 % less processor time per second of audio",
+      "values": [1.639, 2.294],
+      "labels": ["1.64 ms per 30 ms · load 5.5 %", "2.29 ms per 32 ms · load 7.2 %"]
+    },
+    {
+      "title": "Flash",
+      "verdict": "17 times less",
+      "scale": "KB",
+      "values": [22.2, [84.2, 286.7]],
+      "labels": ["22 KB, weights included", "371 KB: 84 code + 287 model"]
+    },
+    {
+      "title": "Internal RAM",
+      "verdict": "14 KB more",
+      "scale": "KB",
+      "values": [34.5, 20.6],
+      "labels": ["34.5 KB", "20.6 KB"]
+    },
+    {
+      "title": "PSRAM",
+      "verdict": "not needed",
+      "scale": "KB",
+      "values": [0, 306.4],
+      "labels": ["0", "306 KB"]
+    }
+  ],
+  "source": "COMPARISON.md and BENCHMARK.md: ESP32-S3 board, ESP-IDF v5.5.7, mean over the TEN VAD test set, memory per detector, load of one core, 31.12.2026"
+}

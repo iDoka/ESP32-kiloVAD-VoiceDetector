@@ -1,0 +1,8 @@
+# SPDX-FileCopyrightText: 2026 Dmitry Murzinov
+# SPDX-License-Identifier: MIT
+
+version: "0.3.3"
+description: kiloVAD 2.1k voice activity detector (16-bit network, float or integer front end), with an interface shaped like the VADNet of esp-sr
+dependencies:
+  idf: ">=5.0"
+  espressif/esp-dsp: "==1.8.2"

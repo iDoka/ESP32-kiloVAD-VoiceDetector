@@ -1,0 +1,4 @@
+# SPDX-FileCopyrightText: 2026 Dmitry Murzinov
+# SPDX-License-Identifier: MIT
+
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y

@@ -1,0 +1,17 @@
+# SPDX-FileCopyrightText: 2026 Dmitry Murzinov
+# SPDX-License-Identifier: MIT
+#
+# Common to both chips; ESP-IDF adds sdkconfig.defaults.<target> of the same folder by itself.  The chip is chosen
+# with -DIDF_TARGET=esp32s3 or -DIDF_TARGET=esp32p4 (the Makefile passes CHIP).  The board needs 16 MB of flash and
+# PSRAM.
+CONFIG_COMPILER_OPTIMIZATION_PERF=y
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
+CONFIG_SPIRAM=y
+CONFIG_SR_VADN_VADNET1_MEDIUM=y
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=32768
+CONFIG_ESP_TASK_WDT_EN=n
+CONFIG_ESP_INT_WDT=n
+CONFIG_ESP_CONSOLE_UART_DEFAULT=y
+CONFIG_ESP_CONSOLE_SECONDARY_USB_SERIAL_JTAG=y

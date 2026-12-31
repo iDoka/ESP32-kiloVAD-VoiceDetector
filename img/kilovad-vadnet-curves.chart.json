@@ -1,0 +1,75 @@
+{
+  "type": "line",
+  "title": "At equal recall kiloVAD takes fewer pauses for speech than VADNet",
+  "subtitle": [
+    "false positive rate on pauses at the recall of the x axis, TEN VAD test set, one ESP32-S3 board",
+    "per cent, lower is better; dashed: the same recordings 20 dB quieter"
+  ],
+  "unit": "%",
+  "decimals": 1,
+  "x_title": "recall on speech",
+  "y_min": 0,
+  "categories": [
+    "60 %",
+    "65 %",
+    "70 %",
+    "75 %",
+    "80 %",
+    "85 %",
+    "90 %"
+  ],
+  "series": [
+    {
+      "name": "kiloVAD",
+      "values": [
+        2.93,
+        4.01,
+        4.81,
+        6.53,
+        9.14,
+        12.99,
+        20.87
+      ]
+    },
+    {
+      "name": "VADNet",
+      "values": [
+        4.22,
+        5.71,
+        7.94,
+        10.32,
+        15.91,
+        25.06,
+        38.91
+      ]
+    },
+    {
+      "name": "kiloVAD, −20 dB",
+      "values": [
+        2.86,
+        3.84,
+        4.63,
+        6.13,
+        8.85,
+        12.37,
+        20.38
+      ],
+      "dashed": true
+    },
+    {
+      "name": "VADNet, −20 dB",
+      "values": [
+        4.51,
+        5.6,
+        7.85,
+        9.81,
+        12.97,
+        19.36,
+        32.01
+      ],
+      "dashed": true
+    }
+  ],
+  "colors": ["#C0284A", "#4f68b0", "#C0284A", "#4f68b0"],
+  "source": "COMPARISON.md: esp-sr 3.0.0 (vadnet1_medium, decisions per frame, linear interpolation between its thresholds), kiloVAD port 0.3.0 (chunk 30 ms), 31.12.2026"
+}

@@ -1,0 +1,60 @@
+# SPDX-FileCopyrightText: 2026 Dmitry Murzinov
+# SPDX-License-Identifier: MIT
+
+menu "kiloVAD"
+
+    config KILOVAD_HOP_FRAMES
+        int "Default chunk size, in frames of 10 ms"
+        range 1 20
+        default 3
+        help
+            Number of 160-sample frames consumed by one call of the detector when the application does not
+            choose a chunk size itself.  One decision is made per chunk, so this sets both the latency of the
+            detector and its processor load.  The upstream kiloVAD demo decides every 50 ms (5 frames).
+
+    config KILOVAD_FLOAT_FRONTEND
+        bool "Float front end with the radix-4 FFT of esp-dsp"
+        depends on SOC_CPU_HAS_FPU
+        default y
+        help
+            Computes the spectrum and the mel power in single precision; the FFT is the radix-4 one of esp-dsp
+            (assembly on the ESP32-S3 and the ESP32-P4).  The front end then costs less than half of what the
+            integer one costs; both follow the float original equally well.
+
+            A task that calls the detector uses the floating-point unit: on the ESP32-S3 and the ESP32-P4 such a
+            task is pinned to the core it runs on, and the detector must not be called from an interrupt handler.
+            See HARDWARE.md.
+
+            Disable this option to build the integer front end, which is the only one on chips without a
+            floating-point unit and the one that matches the Python model bit for bit on every target.
+
+    config KILOVAD_USE_PIE
+        bool "Use the vector instructions of the chip in the network kernels"
+        depends on IDF_TARGET_ESP32S3 || (IDF_TARGET_ESP32P4 && !ESP32P4_SELECTS_REV_LESS_V3)
+        default y
+        help
+            Builds the 1x1 and depthwise convolution kernels written with the PIE vector instructions of the
+            ESP32-S3 or of the ESP32-P4.  They are compared with the portable C kernels on the first use
+            (kilovad_selftest()); if the results differ, the C kernels are used.  The scores are the same either
+            way.  Disable this option to build the C kernels alone.
+
+            ESP32-S3: checked bit for bit in the Espressif QEMU fork and on a board (chip revision v0.2).  On
+            that board they take 0.35 ms per decision where the C kernels take 2.1 ms.
+
+            ESP32-P4: for chip revisions 3.0 and later (the earlier revisions have another version of the
+            extension; the C kernels are built for them).  Checked bit for bit in QEMU built from the
+            development branch of the Espressif fork only, not on silicon: the self-test catches a wrong
+            result, it cannot catch an instruction that the chip refuses.
+
+    config KILOVAD_PLACE_IN_RAM
+        bool "Keep the code and the tables of the detector in RAM"
+        default n
+        help
+            Links the code of the component into IRAM and its constant tables into DRAM instead of flash (8 to
+            12 KB and 11 to 14 KB).  The scores are the same.  Code and tables in flash are read through the
+            flash cache of the chip; on a chip with a small cache (16 KB on the ESP32-C3) the detector does not
+            fit and every decision waits for flash reads.  On the ESP32-P4 the detector fits the caches of the
+            core and the option does not make a decision faster.  See BENCHMARK.md for what the option buys per
+            chip.
+
+endmenu
